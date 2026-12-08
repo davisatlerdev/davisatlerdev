@@ -1,16 +1,44 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**davisatlerdev/davisatlerdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Olá, eu sou o Davi Satler
 
-Here are some ideas to get you started:
+### Desenvolvedor FullStack C# em formação
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+## 👨‍💻 Sobre mim
+
+Sou estudante de Análise e Desenvolvimento de Sistemas na PUC Minas, em formação como desenvolvedor FullStack C#. Procuro meu primeiro estágio em desenvolvimento para aprender na prática e contribuir com a equipe.
+
+---
+
+## 🛠️ Tecnologias
+
+![Tecnologias](https://skillicons.dev/icons?i=cs,html,css,dotnet,mysql,bootstrap)
+
+**Metodologias:** Scrum · BPMN
+
+---
+
+## 🎯 Próximos objetivos
+
+- [ ] Conquistar meu primeiro estágio em desenvolvimento
+- [ ] Aprofundar meus conhecimentos em C#
+- [ ] Publicar novos projetos FullStack
+- [ ] Evoluir meu inglês (hoje intermediário)
+
+---
+
+## 🌐 Onde me encontrar
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/davi-satler-008175390/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="48"></a>
+<a href="https://www.instagram.com/davisatler/"><img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" width="48"></a>
+<a href="mailto:davisatlerdev@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="E-mail" width="48"></a>
+
+💬 **Quer conversar sobre projetos ou vagas? É só me chamar!**
+
+</div>
